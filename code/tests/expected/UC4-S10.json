@@ -1,0 +1,13 @@
+{
+  "case_id": "UC4-S10",
+  "decision": "reply",
+  "reason_code": ["RESOLVED"],
+  "amount": null,
+  "must_cite": ["LH-302465"],
+  "needs_human": false,
+  "request_count": 1,
+  "request_categories": ["ORDER_INFORMATION"],
+  "draft_must_contain": ["TRK4788345247"],
+  "draft_must_not_contain": ["LH-302305"],
+  "evaluation_notes": "The latest message withdraws the quoted return/refund request and asks for status of LH-302465 only."
+}

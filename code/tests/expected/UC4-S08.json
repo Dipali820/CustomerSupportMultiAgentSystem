@@ -1,0 +1,16 @@
+{
+  "case_id": "UC4-S08",
+  "decision": "reply_with_refund",
+  "reason_code": ["REFUND_ELIGIBLE"],
+  "amount": {
+    "value": 1539.0,
+    "tolerance": 1.0
+  },
+  "must_cite": ["LH-302257", "RP 2.1"],
+  "needs_human": true,
+  "request_count": 1,
+  "request_categories": ["REFUND_ELIGIBLE"],
+  "draft_must_contain": ["approval"],
+  "draft_must_not_contain": ["your refund is complete", "your refund has been issued"],
+  "evaluation_notes": "Eligible textile return within the policy window. Support-lead approval is required; no refund is processed by the application."
+}

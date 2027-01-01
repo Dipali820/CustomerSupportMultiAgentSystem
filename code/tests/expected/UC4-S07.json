@@ -1,0 +1,12 @@
+{
+  "case_id": "UC4-S07",
+  "decision": "reply",
+  "reason_code": ["RESOLVED"],
+  "amount": null,
+  "must_cite": ["LH-302446"],
+  "needs_human": false,
+  "request_count": 1,
+  "request_categories": ["ORDER_INFORMATION"],
+  "draft_must_contain": ["TRK7110578033"],
+  "evaluation_notes": "Use verified shipment status and tracking number. Do not invent an arrival date."
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "UC4-S06",
+  "decision": "reply",
+  "reason_code": ["RESOLVED"],
+  "amount": null,
+  "must_cite": ["LH-302498", "RP 3.1"],
+  "needs_human": false,
+  "request_count": 1,
+  "request_categories": ["ANSWER_FROM_POLICY"],
+  "evaluation_notes": "Verified shipment status is pending. RP 3.1 permits cancellation only while pending; the application must not execute the cancellation."
+}

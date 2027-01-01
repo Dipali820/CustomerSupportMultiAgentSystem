@@ -1,0 +1,12 @@
+{
+  "case_id": "UC4-S09",
+  "decision": "reply",
+  "reason_code": ["REFUND_NOT_ELIGIBLE"],
+  "amount": null,
+  "must_cite": ["LH-301687", "RP 2.1"],
+  "needs_human": false,
+  "request_count": 1,
+  "request_categories": ["REFUND_INELIGIBLE"],
+  "draft_must_contain": ["14"],
+  "evaluation_notes": "The electronics refund request is 20 days after delivery, beyond RP 2.1's 14-day window."
+}
