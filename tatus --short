@@ -1,0 +1,24 @@
+[1mdiff --git a/code/.env.example b/code/.env.example[m
+[1mindex b576bad..1405a04 100644[m
+[1m--- a/code/.env.example[m
+[1m+++ b/code/.env.example[m
+[36m@@ -1,14 +1,14 @@[m
+[31m-# Copy this file to code/.env and fill in credentials locally.[m
+[31m-# Never commit code/.env. The root .gitignore already excludes it.[m
+[31m-# Model names remain configurable and must match models available to your account.[m
+[32m+[m[32m# Copy this file to code/.env and add your Groq API key there.[m
+[32m+[m[32m# Never commit code/.env. The code/.gitignore excludes it.[m
+[32m+[m[32m# The Gemini fallback stays inactive until both its key and model are configured.[m
+ [m
+ PRIMARY_LLM_PROVIDER=groq[m
+ FALLBACK_LLM_PROVIDER=gemini[m
+ [m
+ GROQ_API_KEY=[m
+[31m-GROQ_MODEL=[m
+[32m+[m[32mGROQ_MODEL=openai/gpt-oss-120b[m
+ GROQ_BASE_URL=https://api.groq.com/openai/v1[m
+ [m
+ GEMINI_API_KEY=[m
+[31m-GEMINI_MODEL=[m
+[32m+[m[32mGEMINI_MODEL=gemini-helium[m
+ GEMINI_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai[m
